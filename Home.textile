@@ -1,0 +1,3 @@
+Welcome to the SystemOS wiki!
+- This is SystemOS an free-openscorce project created at ATI/ARG ( ARIZONAGAMES / ARIZONATECHNOLOGIESIT ) ;)
+- This is a Open-Ati-License
